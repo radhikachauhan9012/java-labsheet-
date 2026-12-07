@@ -1,0 +1,25 @@
+JAVA LAB SHEET – 9
+Generic
+
+Q1. Generic Box
+Value: 100
+Value: Java
+Value: 25.5
+
+Q2. Generic Result
+Integer Result:
+Marks: 85
+Double Result:
+Marks: 92.5
+
+Q3. Generic Student
+Student ID: 253026182
+
+Q4. Generic Pair
+Employee ID: 101
+Employee Name: Aman
+
+Q5. Product Pair
+Product ID: 1, Product Price: 499.5
+Product ID: 2, Product Price: 799.0
+Product ID: 3, Product Price: 1299.99

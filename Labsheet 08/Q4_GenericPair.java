@@ -1,0 +1,21 @@
+class Pair<T, U> {
+    private T employeeId;
+    private U employeeName;
+
+    Pair(T employeeId, U employeeName) {
+        this.employeeId = employeeId;
+        this.employeeName = employeeName;
+    }
+
+    void display() {
+        System.out.println("Employee ID: " + employeeId);
+        System.out.println("Employee Name: " + employeeName);
+    }
+}
+
+public class Q4_GenericPair {
+    public static void main(String[] args) {
+        Pair<Integer, String> employee = new Pair<>(101, "Aman");
+        employee.display();
+    }
+}
