@@ -38,13 +38,4 @@ This repository contains 20 Java practical programs selected from Lab Sheet 03. 
 17. Find the maximum element in a 3-D array.
 18. Search for an element in a 3-D array and display its position.
 19. Create and display a jagged array with 3 rows of different lengths.
-20. Store marks for students where each student has taken a different number of subjects, then display them.
-
-### How to Run a Program
-1. Install JDK 19 or higher.
-2. Open the terminal in the `src` folder.
-3. Compile a program, for example: `javac Q01_Input_Display_1D_Array.java`
-4. Run it using the class name, for example: `java Q01`
-5. Enter the input when prompted.
-
-**Note:** Each Java file is an independent program. Compile and run one program at a time.
+20. Store marks for students where each student has taken a different number of subjects, then display 
