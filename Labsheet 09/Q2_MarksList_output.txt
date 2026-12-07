@@ -1,0 +1,4 @@
+Marks: [85, 90, 78, 88, 92]
+First Mark: 85
+Last Mark: 92
+Middle Mark: 78

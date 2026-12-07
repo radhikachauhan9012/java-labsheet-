@@ -1,0 +1,2 @@
+Student Names: [Aarav, Riya, Rahul, Priya, Aman, Neha, Karan, Simran, Arjun, Anjali]
+Total Students: 10
