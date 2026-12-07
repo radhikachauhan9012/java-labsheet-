@@ -44,8 +44,4 @@ HOW TO COMPILE AND RUN
 3. Compile a program, for example:
       javac Q01_ArithmeticException.java
 4. Run it using:
-      java Q01_ArithmeticException
-5. Repeat the same steps for Q02 through Q05.
-
-Note: The output text files show sample runs. Your output may differ depending on
-which values you enter.
+      java 
