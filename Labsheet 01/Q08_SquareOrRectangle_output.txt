@@ -1,2 +1,0 @@
-Enter length and breadth: 5 5
-It is a square.
