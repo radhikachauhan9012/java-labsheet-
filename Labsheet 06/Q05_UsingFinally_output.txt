@@ -1,0 +1,7 @@
+Sample Output:
+Enter first number: 18
+Enter second number: 3
+Division result: 6
+Program execution completed.
+
+The finally message is displayed whether an exception occurs or not.

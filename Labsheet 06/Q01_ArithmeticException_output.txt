@@ -1,0 +1,4 @@
+Sample Output:
+Enter first integer: 20
+Enter second integer: 0
+Error: Division by zero is not allowed.

@@ -1,0 +1,7 @@
+Sample Output:
+Enter first number: 25
+Enter second number: 0
+Error: Division by zero is not allowed.
+
+Note: The program uses separate catch blocks for ArithmeticException,
+ArrayIndexOutOfBoundsException, and NumberFormatException.
